@@ -1,6 +1,11 @@
 name: deploy-book
 
-# Publishes the committed folder _book/ to GitHub Pages.
+# Publishes the committed folder _book/ as the website.
+#
+#   mirror         copies main to GitLab, where .gitlab-ci.yml publishes the same website.
+#                  Skipped until the repository secrets GITLAB_REPO_URL, GITLAB_USERNAME
+#                  and GITLAB_TOKEN exist. It overwrites main on GitLab.
+#   build, deploy  GitHub Pages.
 #
 # Nothing is rendered here: the whole book takes hours, longer than a GitHub-hosted
 # job may run. Locally: `python tools/build_all.py`, then commit _book/.
@@ -11,22 +16,43 @@ name: deploy-book
 on:
   push:
     branches: [main]
-    paths:
-      - '_book/**'
-      - '.github/workflows/build.yml'
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
+  mirror:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Mirror repository to GitLab
+        env:
+          GITLAB_REPO_URL: ${{ secrets.GITLAB_REPO_URL }}
+          GITLAB_USERNAME: ${{ secrets.GITLAB_USERNAME }}
+          GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "$GITLAB_REPO_URL" ] || [ -z "$GITLAB_USERNAME" ] || [ -z "$GITLAB_TOKEN" ]; then
+            echo "::notice::GitLab mirror skipped: its three secrets are not set."
+            exit 0
+          fi
+          git remote add gitlab "$GITLAB_REPO_URL"
+          BASIC_AUTH="$(printf '%s:%s' "$GITLAB_USERNAME" "$GITLAB_TOKEN" | base64 | tr -d '\n')"
+          echo "::add-mask::$BASIC_AUTH"
+          git -c "http.extraHeader=AUTHORIZATION: Basic ${BASIC_AUTH}" push --force gitlab "HEAD:refs/heads/main"
+          git -c "http.extraHeader=AUTHORIZATION: Basic ${BASIC_AUTH}" push --force --tags gitlab
+
   build:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -45,6 +71,9 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
