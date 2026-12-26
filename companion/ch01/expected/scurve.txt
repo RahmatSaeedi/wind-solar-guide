@@ -1,0 +1,3 @@
+fictional spend profile: 4.2 % of capital over months 0-29 (development),
+95.8 % over months 29-55 (procurement and construction)
+spent by month 24: 3.8 %; by month 29: 4.2 %; by month 43: 59.7 %

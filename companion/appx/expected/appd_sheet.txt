@@ -1,0 +1,6 @@
+inputs: P=20 MW, pf=0.95, U=33 kV, L=1.88 km, r90=0.0613, x=0.101 ohm/km
+current: 368.3 A
+approximation: 0.3264 % = 107.7 V
+exact phasor: 0.3268 % = 107.8 V
+difference: 0.12 % of the exact value
+loss: 46.9 kW

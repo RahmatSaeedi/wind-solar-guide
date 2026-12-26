@@ -1,0 +1,38 @@
+Part 1: numbers of the mastery test
+Q1 heat per metre: 12.4 W/m
+Q1 rise: 8.3 K
+Q1 wrong rise: 8,255 K
+Q2 rise with hot resistance: 9.2 K
+Q2 sun on the cable: 36 W/m
+Q2 sun, rise alone: 24 K
+Q3 mean power: 32.6 MW
+Q3 on 110 MW: 29.6 %
+Q3 on 100 MW: 32.6 %
+Q3 energy: 285.6 GWh
+Q4 daily sum: 401 MWh
+Q5 sun energy: 96.44 GWh
+Q5 wind part: 8.5 GWh
+Q5 sun part: 1.9 GWh
+Q5 together: 8.7 GWh
+Q5 relative: 3.2 %
+Q5 capacity factor: 31.2 %
+Q5 density: 13.8 %
+Q6 energy A: 1,308 kWh
+Q6 energy B: 949 kWh
+Q6 saving: 25.1
+Q6 annuity: 9.108
+Q6 value: 229
+Q6 times: 11
+Q7 exact: 28.76
+Q7 step 2: 32.00
+Q7 error 2: 3.24
+Q7 step 1: 30.00
+Q7 error 1: 1.24
+Q7 step 0.5: 29.32
+Q7 error 0.5: 0.56
+Q7 step for 0.1: 0.09 h
+Q7 check 5 min: 0.09
+Q8 expected cost: 31.5
+Q8 break-even: 57 %
+Q9 at the hub: 8.2 m/s
+Q9 power: 36 %

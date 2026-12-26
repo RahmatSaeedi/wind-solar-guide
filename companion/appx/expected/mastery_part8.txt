@@ -1,0 +1,28 @@
+Part 8: numbers of the mastery test
+Q1 current of 265 kVA: 382 A
+Q1 current of 315 kVA: 455 A
+Q2 A evaluated: 1248 k u
+Q2 A mean delay: 0.8 weeks
+Q2 A with delay: 1268.0 k u
+Q2 B evaluated: 1254 k u
+Q2 B mean delay: 0.1 weeks
+Q2 B with delay: 1256.5 k u
+Q2 gap: 11.5 k u
+Q3 pass with 5 bad: 59 %
+Q3 pass with 25 bad: 7 %
+Q4 mean of K1 and K2: 71 C
+Q4 mean of K3: 79.5 C
+Q5 energy used: 179 kWh
+Q5 share: 6 %
+Q5 left: 24 %
+Q6 corrected: 0.814
+Q6 low: 0.802
+Q6 high: 0.826
+Q7 late notice, filled: 16
+Q7 late notice, tested: 23
+Q7 early notice, filled: 13
+Q7 early notice, tested: 21
+Q7 gained: 2 days
+Q8 last three of B: 17.3 micro-ohm
+Q8 first seven of B: 14.1 micro-ohm
+Q8 all of A: 13.8 micro-ohm

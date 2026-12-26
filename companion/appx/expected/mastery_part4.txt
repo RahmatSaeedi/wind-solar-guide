@@ -1,0 +1,58 @@
+Part 4: numbers of the mastery test
+Q1 line loss: 0.33 MW
+Q1 transformer and bus: 0.48 MW
+Q1 at 33 kV: 60.8 MW
+Q1 at the bay: 59.2 MW
+Q2 fixed cap: 54 MW
+Q2 cut fixed: 30 MWh
+Q2 cut moving: 18 MWh
+Q2 saved: 12 MWh
+Q3 half A: 42.1 MVA
+Q3 mixed half: 36.8 MVA
+Q3 one transformer: 38 MW
+Q3 above 38: 24.4 GWh
+Q3 four months: 8.1 GWh
+Q3 expected: 163 MWh
+Q4 one way: 0.927
+Q4 usable: 16 MWh
+Q4 reserve: 4.3 MWh
+Q4 critical: 2.6 MWh
+Q4 left: 9.1 MWh
+Q4 sold: 8.4 MWh
+Q4 bought: 9.8 MWh
+Q4 gain a day: 367
+Q4 gain a year: 110
+Q4 yearly cost: 878
+Q4 share: 13 %
+Q4 reserve price: 22
+Q5 from the cells: 15.1 MWh
+Q5 wrong: 16.3 MWh
+Q6 nominal rate: 9.67 %
+Q6 value A: 540
+Q6 value B: 593
+Q6 B better: 10 %
+Q6 annuity: 9.014
+Q6 service P50 A: 7,880
+Q6 service P90 A: 7,710
+Q6 loan A: 69.5
+Q6 service P50 B: 7,130
+Q6 service P90 B: 6,959
+Q6 loan B: 62.7
+Q6 weakest year of B: 57.4
+Q6 loan A, growing cost: 60.5
+Q6 loan B, growing cost: 62.2
+Q6 loan B, growing instalments: 75.5
+Q7 short: 160
+Q7 free year 6: 1,760
+Q7 to owners year 6: 1,600
+Q7 free year 3: 640
+Q7 failure: 502
+Q7 in the ratio: 0.06
+Q7 year 7 with the failure: 1.19
+Q7 year 5 without it: 1.04
+Q8 more cut: 6 GWh
+Q8 a year: 372
+Q8 annuity: 8.706
+Q8 real rate, wrong here: 3,941
+Q8 value: 3,239
+Q8 loan: 2.8

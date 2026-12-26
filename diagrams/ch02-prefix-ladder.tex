@@ -1,0 +1,18 @@
+% Chapter 2 (rewrite): prefixes from milli to giga, with one power on each step.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \def\rung#1#2#3#4#5{%
+    \draw[cInkB, line width=0.7pt, fill=cWind!#5] (0,#1) rectangle (2.4,#1+0.8);
+    \node[text=cInk] at (1.2,#1+0.4) {$10^{#2}$};
+    \node[anchor=west, text=cInk, font=\small\bfseries] at (2.6,#1+0.4) {#3};
+    \node[anchor=west, text=cInk] at (5.4,#1+0.4) {#4};}
+  \rung{0}{-3}{میلی، $\text{m}$}{چراغ نشانگر کوچک، $50\,\text{mW}$}{4}
+  \rung{1.1}{0}{بدون پیشوند}{لامپ خانگی، $10\,\text{W}$}{10}
+  \rung{2.2}{3}{کیلو، $\text{k}$}{یک رشته ۲۶ ماژولی، $14.3\,\text{kW}$}{17}
+  \rung{3.3}{6}{مگا، $\text{M}$}{یک توربین، $5\,\text{MW}$}{25}
+  \rung{4.4}{9}{گیگا، $\text{G}$}{ده نیروگاه مانند P، $1\,\text{GW}$}{34}
+  \foreach \y in {0.8,1.9,3.0,4.1} \draw[flow] (-0.2,\y-0.35) to[bend left=55] (-0.2,\y+0.65);
+  \foreach \y in {0.95,2.05,3.15,4.25} \node[anchor=east, text=cInkB, font=\footnotesize] at (-0.55,\y) {$\times1000$};
+\end{tikzpicture}}
+\end{document}

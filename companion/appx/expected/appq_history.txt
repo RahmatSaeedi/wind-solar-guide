@@ -1,0 +1,9 @@
+releases, their checksums and their changed files
+  1.0.0: 15 files, all checksums match
+  1.1.0: 21 files, all checksums match
+      new files 6, removed 0, changed 5:
+        CHANGELOG.md
+        README.md
+        assumptions.csv
+        data_dictionary.csv
+        expected_results.json

@@ -1,0 +1,31 @@
+Part 7: numbers of the mastery test
+Q1 true: 56 MW
+Q1 shown: 68 MW
+Q1 signal at the shown cap: 16 mA
+Q1 true at the shown cap: 40 MW
+Q1 lost: 48 MWh
+Q1 money: 2,976 u
+Q1 shown at rest: 40 MW
+Q2 clock error: 2.2 s
+Q3 noise of the year: 0.26 %
+Q3 bias of the year: 1.3 GWh
+Q5 today: 0.44 s
+Q5 inspection only: 0.49 s
+Q5 filter only: 0.54 s
+Q5 both: 0.59 s
+Q5 both, short cycle: 0.49 s
+Q7 one person: 7.5 h
+Q7 two people: 5.5 h
+Q7 bad copy: 9.5 h
+Q7 mean: 6.1 h
+Q9 stops: 1.6 GWh
+Q9 orders: 2.4 GWh
+Q9 dust: 1.1 GWh
+Q9 all lines, wrong: 16.4 GWh
+Q9 gap: 7.6 GWh
+Q9 known: 6.3 GWh
+Q9 rest: 1.3 GWh
+Q9 uncertainty: 2.5 GWh
+Q9 contractor: 1.6 GWh
+Q9 money: 99 k u
+Q9 money of the gap: 471 k u

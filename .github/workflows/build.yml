@@ -1,0 +1,53 @@
+name: deploy-book
+
+# Publishes the committed folder _book/ to GitHub Pages.
+#
+# Nothing is rendered here: the whole book takes hours, longer than a GitHub-hosted
+# job may run. Locally: `python tools/build_all.py`, then commit _book/.
+#
+# One-time setting in the repository: Settings -> Pages -> Source: GitHub Actions.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '_book/**'
+      - '.github/workflows/build.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Check the committed build is there
+        run: |
+          test -f _book/index.html || { echo "::error:: _book/index.html missing: build locally and commit _book/"; exit 1; }
+          echo "site files: $(find _book -type f | wc -l), size: $(du -sh _book | cut -f1)"
+          ls -la _book/*.pdf _book/*.epub
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _book
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

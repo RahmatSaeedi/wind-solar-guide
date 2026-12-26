@@ -1,0 +1,36 @@
+Part 6: numbers of the mastery test
+Q1 uplift: 4.6 MN
+Q1 weight dry: 34.0 MN
+Q1 e dry: 4.7 m
+Q1 area dry: 133 m2
+Q1 pressure dry: 255 kPa
+Q1 weight wet: 29.4 MN
+Q1 e wet: 5.4 m
+Q1 area wet: 108 m2
+Q1 pressure wet: 273 kPa
+Q2 rate: 48 m3/h
+Q2 hours: 10.4 h
+Q2 sound: 45.0 dB(A)
+Q2 three trucks: 30 min
+Q3 hours: 40000 h
+Q3 upper rate: 15
+Q4 hook load: 134 t
+Q4 use at 22 m: 84 %
+Q4 chart at 28 m: 117.5 t
+Q4 use at 28 m: 114 %
+Q6 duration: 56 min
+Q6 missing time: 14 min
+Q6 missing water: 26 m3
+Q6 runoff: 110 m3
+Q6 runoff 70: 131 m3
+Q7 wells: 23,328 m3
+Q7 missing: 21,672 m3
+Q7 with half the dust water: 7,672 m3
+Q7 a day: 26 m3
+Q7 share mean year: 114 %
+Q7 share dry year: 228 %
+Q8 more carbon: 152 t
+Q8 more energy: 30 GWh
+Q8 of the addition: 5.1 g/kWh
+Q8 plant before: 11.6 g/kWh
+Q8 plant after: 11.3 g/kWh

@@ -1,0 +1,27 @@
+Part 10: numbers of the mastery test
+Q1 share of rated: 18 Mvar
+Q1 power factor at 60 MW: 19.7 Mvar
+Q1 power factor at 15 MW: 4.9 Mvar
+Q6 buyer's edge: 117 kW
+Q6 seller's edge: 123 kW
+Q6 risk of unit 3: 34 %
+Q6 risk of unit 2: 12 %
+Q7 heat grows by: 64 %
+Q8 three months of cap: 89 k u
+Q8 month: 29.8 k u
+Q8 break-even: 2.5 months
+Q9 all answers good: 22 months
+Q9 full study: 27 months
+Q9 delay: 5 months
+Q9 water slow: 22 months
+Q9 both slow: 27 months
+Q9 float of land and environment: 2 months
+Q9 float of water: 6 months
+Q10 less energy: 4.5 GWh
+Q10 new P50: 207.5 GWh
+Q10 new P90: 191.5 GWh
+Q10 less income: 279 k u
+Q10 old ratio: 1.20
+Q10 new ratio: 1.16
+Q10 new loan: 67.4 M u
+Q10 wrong, on all energy: 6.4 GWh
