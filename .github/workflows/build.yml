@@ -5,7 +5,8 @@ name: deploy-book
 # Nothing is rendered here: the whole book takes hours, longer than a GitHub-hosted
 # job may run. Locally: `python tools/build_all.py`, then commit _book/.
 #
-# One-time setting in the repository: Settings -> Pages -> Source: GitHub Actions.
+# One-time setting in the repository, needed before the first run:
+# Settings -> Pages -> Source: GitHub Actions.
 
 on:
   push:
